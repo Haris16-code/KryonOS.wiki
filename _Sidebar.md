@@ -8,6 +8,7 @@
 - [Wiring Diagrams](Wiring-Diagrams)
 - [Controlling the Device](Controlling-Device)
 - [Built-in App Store](App-Store)
+- [Setup KryonCloud](How-To-Setup-KryonCloud)
 - [Web Server Management](Web-Server)
 - [KryonOS Javascript Runtime](KryonOS-Javascript-Runtime)
 
