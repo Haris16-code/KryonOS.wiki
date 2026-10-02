@@ -3,7 +3,7 @@
 The KryonOS JavaScript Runtime is a tailored implementation designed specifically to bring high-level JS execution to the RAM-constrained ESP32.
 
 ## The Duktape Engine
-KryonOS uses the **Duktape 2.x**
+KryonOS uses the **Duktape 2.7.0**
 
 ### Memory Constraints & Optimization
 The ESP32-WROOM has approximately 520KB of total SRAM. However, after the Wi-Fi stack, the LittleFS buffers, and the C++ OS Kernel load, there is typically only around **90KB of usable free RAM** left for the JS Engine.
