@@ -1,5 +1,17 @@
 # Frequently Asked Questions (FAQ)
 
+### Why has KryonOS dropped support for ESP32 boards without PSRAM, such as the ESP32-D0WD and CYD?
+
+The main reason is **RAM limitations**. KryonOS requires PSRAM to operate properly, especially when running JavaScript applications.
+
+Boards such as the ESP32-D0WD and CYD do not have PSRAM, which means they cannot provide enough memory for JavaScript applications to run reliably.
+
+Technically, KryonOS can boot successfully on these boards, but JavaScript applications will not run properly due to insufficient memory. Therefore, we have dropped official support for boards without PSRAM.
+
+**Will support return in the future?**
+
+Possibly! We may reconsider support for these boards in future releases if we find a way to optimize memory usage and make JavaScript applications run reliably on hardware without PSRAM.
+
 ### My ESP32 is crashing with a red "Out Of RAM Error" screen!
 This means your JavaScript app attempted to allocate more memory than the ESP32 had available (usually >90KB). 
 **Fix:**
